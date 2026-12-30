@@ -76,7 +76,7 @@
   // Copy buttons.
   const copyText = async (t) => {
     try { await navigator.clipboard.writeText(t); return true; } catch {
-      const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.append(a); a.select();
+      const a = document.createElement('textarea'); a.value = t; a.className = 'copy-fallback'; document.body.append(a); a.select();
       let ok = false; try { ok = document.execCommand('copy'); } catch {} a.remove(); return ok;
     }
   };

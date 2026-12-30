@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Set up Pippin for macOS</title>
 <meta name="description" content="Install Pippin on your Mac, give it permission and connect Claude Code, Codex, Hermes, Claude Desktop or another MCP app.">
@@ -111,7 +113,7 @@
 <p><a href="https://github.com/mattwag05/pippin/tree/v3.0.0/docs">Documentation for 3.0.0</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
 </div>
 </footer>
-<p id="said" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+<p id="said" role="status" class="visually-hidden"></p>
 <script src="assets/site.js"></script>
 </body>
 </html>
