@@ -15,6 +15,8 @@ a:hover{text-decoration-thickness:3px}
 code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:.4rem}
 [hidden]{display:none!important}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.copy-fallback{position:fixed;opacity:0}
 .wrap{max-width:74rem;margin:0 auto;padding:0 max(1.15rem,4vw)}
 .skip{position:absolute;left:1rem;top:-5rem;z-index:9;background:var(--gold);color:var(--gold-ink);padding:.7rem 1rem;border-radius:.6rem}
 .skip:focus{top:1rem}
