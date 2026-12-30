@@ -106,18 +106,36 @@
 <li class="cell"><b class="cap">Pippin does</b><code><b>messages_search</b><br>query: "meet", sinceHours: 48</code></li>
 <li class="cell"><b class="cap">Your agent answers</b><p class="say">At the north gate, at 6:15. Mina wrote that last night.</p></li>
 </ol>
-<dl class="can"><div><dt>It can look up</dt><dd>chats and messages</dd></div><div><dt>It can also</dt><dd>write a draft, which you send yourself</dd></div></dl>
+<dl class="can"><div><dt>It can look up</dt><dd>the chats you name</dd></div><div><dt>It can also</dt><dd>write a draft, which you send yourself</dd></div></dl>
 </article>
 <article class="strip memos" id="example-memos" data-app="memos">
 <h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" class="f"/><path d="M8.500 14v4M12.300 11v10M16 8v16M19.700 11.500v9M23.500 14v4"/></svg>Voice Memos</h3>
 <ol class="cells">
 <li class="cell"><b class="cap">You ask</b><p class="say">What did I say in my last voice memo?</p></li>
-<li class="cell"><b class="cap">Pippin does</b><code><b>memos_list</b><br>limit: 1</code><code><b>memos_transcribe</b><br>id: "1F3B8A10-…"</code></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>memos_list</b><br>limit: 1</code><code><b>memos_transcribe</b><br>id: "1F3B8A10-52C4"</code></li>
 <li class="cell"><b class="cap">Your agent answers</b><p class="say">You want to paint the shed blue, and to ask Nora for the leftover primer.</p></li>
 </ol>
 <dl class="can"><div><dt>It can look up</dt><dd>recordings, transcripts and summaries</dd></div><div><dt>It can also</dt><dd>export and delete recordings, or turn one into reminders</dd></div></dl>
 </article>
 <p class="note">An agent you connect can make changes as well as look things up, so give it only the apps you want it to change.</p>
+</div>
+</section>
+<section class="decide" id="approval">
+<div class="wrap two">
+<div>
+<h2>Your agent wants to send. You decide.</h2>
+<p>Sending mail, deleting anything and changing a contact opens a dialog on your Mac. Allow Once covers that one action, once. If you do nothing, it is refused, and no setting turns this off.</p>
+<p>Many smaller changes, like a new reminder, don't ask. An agent that can run commands on your Mac by itself can skip the dialog. <a href="https://github.com/mattwag05/pippin/blob/v3.0.0/docs/safety-model.md">What Pippin checks, and what it can't</a></p>
+</div>
+<div>
+<div class="dlg" role="group" aria-label="A drawn copy of the approval dialog"><b>Pippin: allow this?</b>
+<p>An app on this Mac wants to send an email.</p>
+<p>To: nora@fernhill-garden.example<br>Subject: East bed</p>
+<p>Text (41 characters):<br>| Thursday works. I'll bring the seedlings.</p>
+<p>Allow it only if you asked for exactly this. It is refused if you do nothing.</p>
+<div class="btns"><button type="button" id="deny" disabled>Deny</button><button type="button" id="allow" disabled>Allow Once</button></div></div>
+<p class="did" id="did" aria-live="polite">A drawn copy with the dialog's own words. Nothing is sent from this page.</p>
+</div>
 </div>
 </section>
 <section>
@@ -167,7 +185,7 @@
 <footer>
 <div class="wrap">
 <p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
-<p><a href="https://github.com/mattwag05/pippin/tree/v2.3.1/docs">Documentation for 2.3.1</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
+<p><a href="https://github.com/mattwag05/pippin/tree/v3.0.0/docs">Documentation for 3.0.0</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
 </div>
 </footer>
 <p id="said" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>

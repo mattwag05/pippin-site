@@ -51,6 +51,12 @@
     addEventListener('hashchange', go); go();
   }
 
+  // The approval dialog you can try.
+  const did = $('#did');
+  if (did) for (const [id, text] of [['deny', 'Refused. Nothing is sent, and the agent is told so.'], ['allow', 'Allowed, once. The email goes out, and the next one asks again.']]) {
+    const b = $('#' + id); b.disabled = false; b.onclick = () => { did.textContent = text; };
+  }
+
   // The setup page: the commands follow the apps you tick.
   const agents = $$('.agent');
   if (agents.length) {
