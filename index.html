@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pippin for macOS: your Mac's apps, for your AI agent</title>
+<meta name="description" content="Free, open-source Mac software that lets an AI agent use Mail, Calendar, Reminders, Notes, Contacts, Messages and Voice Memos. Made by Matthew Wagner.">
+<link rel="canonical" href="https://pippin.wagnerclinical.com/">
+<link rel="icon" href="data:image/webp;base64,UklGRn4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGIAAAARYBvJVps3QwtQEkNb0KJsRkYNyH558xQqiggCAYowISOgYHyRZXmM5MIbKCi4uLxOdFCw8zLJO2RaZgudlml5nWlJOhxjGlqZGWZp+4VMv/w+6enxXvBe8V7SXn/wC/SvAFZQOCD2AQAAkAoAnQEqIAAgAALATCWwAnTKEcDegcZ3rQ2GcY8N7BzuAOgB6AHSH+gB5av7M/BL+3f7M+1JgAjQTRCQEYYWvxkysfuEXrkG9DocbRTIYpacom5HjxJ1Co0dUs9AAPpAD0Z5su0WWuCoRFnAlsqGkQYZG+71sSRCG4ozDSrtg1EWqdvvCt7pAzAA1HjkMgB06+zzdOWoXXz2lIN7bBjxt/aBXey6+Xj2iz3XvU8Q8oJuwz8fmY+F/sfzMZt1eAPtcxa7qAq798y+r55T7gHtgh1o65nTkiRaX57bZRUgPCr0cccSWU2U06ml416xEr9J138L/s/C6gpBykw6OBmqo1f5btyxyte97+xtxNsb/lT8s9F7e91NoudcFPAc4QEXUw3pjn6Zh4bKWdyD6qST42XvFct+dad4HaUpqxHEfifZWAVkoPkTNeTd6RCT0cvjPAvPDYx1a0ahi7f+NbkZpnxCHaE3Ij44GhsGe7oEQID842jh0TW3VAZceJMvCEt369nX962y27liR3acn5soqbGExD/PdfaUrsYL3fkQZC3dRDqtZNi7Fje7qtxrH5ro0zdzCyl7T09aI1vzC1zBfHjZxLsrPoAPPNA+ulHm+NnhoB60a3c0Cp//TmAR/QCq3SJg//kQ523/53PIM9vwRi8fvSAAAA==">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#1d1d1f;--soft:#5b5b60;--line:#dcdce0;--panel:#f6f6f7;--go:#a83a12;--go-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#17171a;--ink:#f2f2f4;--soft:#a9a9b0;--line:#36363c;--panel:#202024;--go:#ff9b6b;--go-ink:#1d1d1f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3.5rem 1.25rem 3rem}
+header img{width:96px;height:96px;display:block}
+h1{font-size:2.1rem;line-height:1.2;margin:1rem 0 .6rem}
+h2{font-size:1.2rem;margin:2.4rem 0 .5rem}
+p,ul{margin:0 0 1rem}
+ul{padding-left:1.2rem}
+.lead{font-size:1.2rem;color:var(--soft)}
+a{color:var(--go)}
+.button{display:inline-block;background:var(--go);color:var(--go-ink);text-decoration:none;font-weight:600;padding:.65rem 1.1rem;border-radius:.6rem;margin:0 .8rem .6rem 0}
+.button+a{display:inline-block} pre{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.8rem 1rem;overflow-x:auto;font-size:.95rem}
+footer{border-top:1px solid var(--line);margin-top:2.6rem;padding-top:1rem;color:var(--soft);font-size:.92rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="data:image/webp;base64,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" width="96" height="96" alt="">
+<h1>Pippin for macOS</h1>
+<p class="lead">Free, open-source Mac software that lets an AI agent use Mail, Calendar, Reminders, Notes, Contacts, Messages and Voice Memos on your Mac.</p>
+</header>
+<p>
+<a class="button" href="https://github.com/mattwag05/pippin/releases/latest">Download the latest release</a>
+<a href="https://github.com/mattwag05/pippin">See the source code</a>
+</p>
+
+<h2>How it works</h2>
+<p>Pippin is one program that runs on your Mac. Claude Code, Codex, Hermes and other apps that support MCP, the Model Context Protocol, can start it and ask it to look something up or make a change. You choose which of your apps an agent can use.</p>
+
+<h2>Install</h2>
+<p>You need a Mac with Apple silicon and macOS 15 or later.</p>
+<pre><code>brew install mattwag05/tap/pippin</code></pre>
+<p>Pippin can read an app only after you give it permission in macOS.</p>
+
+<h2>Your data</h2>
+<p>Pippin has no account, no server of its own and no telemetry, and its maker receives none of your data. What your agent reads through Pippin does go to the AI model your agent uses.</p>
+
+<h2>Who makes it</h2>
+<p>Pippin is made and maintained by Matthew Wagner, an individual developer who also owns this domain.</p>
+<p>Despite the address, Pippin is Mac software and not a medical service. Nothing here is medical advice.</p>
+
+<h2>Questions</h2>
+<p>Open an <a href="https://github.com/mattwag05/pippin/issues">issue on GitHub</a>, without private details. For a security problem, use the <a href="https://github.com/mattwag05/pippin/security">private report on GitHub</a>.</p>
+
+<footer>
+<p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
+</footer>
+</main>
+</body>
+</html>
