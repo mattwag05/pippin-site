@@ -6,58 +6,171 @@
 <title>Pippin for macOS: your Mac's apps, for your AI agent</title>
 <meta name="description" content="Free, open-source Mac software that lets an AI agent use Mail, Calendar, Reminders, Notes, Contacts, Messages and Voice Memos. Made by Matthew Wagner.">
 <link rel="canonical" href="https://pippin.wagnerclinical.com/">
-<link rel="icon" href="data:image/webp;base64,UklGRn4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGIAAAARYBvJVps3QwtQEkNb0KJsRkYNyH558xQqiggCAYowISOgYHyRZXmM5MIbKCi4uLxOdFCw8zLJO2RaZgudlml5nWlJOhxjGlqZGWZp+4VMv/w+6enxXvBe8V7SXn/wC/SvAFZQOCD2AQAAkAoAnQEqIAAgAALATCWwAnTKEcDegcZ3rQ2GcY8N7BzuAOgB6AHSH+gB5av7M/BL+3f7M+1JgAjQTRCQEYYWvxkysfuEXrkG9DocbRTIYpacom5HjxJ1Co0dUs9AAPpAD0Z5su0WWuCoRFnAlsqGkQYZG+71sSRCG4ozDSrtg1EWqdvvCt7pAzAA1HjkMgB06+zzdOWoXXz2lIN7bBjxt/aBXey6+Xj2iz3XvU8Q8oJuwz8fmY+F/sfzMZt1eAPtcxa7qAq798y+r55T7gHtgh1o65nTkiRaX57bZRUgPCr0cccSWU2U06ml416xEr9J138L/s/C6gpBykw6OBmqo1f5btyxyte97+xtxNsb/lT8s9F7e91NoudcFPAc4QEXUw3pjn6Zh4bKWdyD6qST42XvFct+dad4HaUpqxHEfifZWAVkoPkTNeTd6RCT0cvjPAvPDYx1a0ahi7f+NbkZpnxCHaE3Ij44GhsGe7oEQID842jh0TW3VAZceJMvCEt369nX962y27liR3acn5soqbGExD/PdfaUrsYL3fkQZC3dRDqtZNi7Fje7qtxrH5ro0zdzCyl7T09aI1vzC1zBfHjZxLsrPoAPPNA+ulHm+NnhoB60a3c0Cp//TmAR/QCq3SJg//kQ523/53PIM9vwRi8fvSAAAA==">
-<style>
-:root{color-scheme:light dark;--bg:#fff;--ink:#1d1d1f;--soft:#5b5b60;--line:#dcdce0;--panel:#f6f6f7;--go:#a83a12;--go-ink:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#17171a;--ink:#f2f2f4;--soft:#a9a9b0;--line:#36363c;--panel:#202024;--go:#ff9b6b;--go-ink:#1d1d1f}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-main{max-width:42rem;margin:0 auto;padding:3.5rem 1.25rem 3rem}
-header img{width:96px;height:96px;display:block}
-h1{font-size:2.1rem;line-height:1.2;margin:1rem 0 .6rem}
-h2{font-size:1.2rem;margin:2.4rem 0 .5rem}
-p,ul{margin:0 0 1rem}
-ul{padding-left:1.2rem}
-.lead{font-size:1.2rem;color:var(--soft)}
-a{color:var(--go)}
-.button{display:inline-block;background:var(--go);color:var(--go-ink);text-decoration:none;font-weight:600;padding:.65rem 1.1rem;border-radius:.6rem;margin:0 .8rem .6rem 0}
-.button+a{display:inline-block} pre{background:var(--panel);border:1px solid var(--line);border-radius:.6rem;padding:.8rem 1rem;overflow-x:auto;font-size:.95rem}
-footer{border-top:1px solid var(--line);margin-top:2.6rem;padding-top:1rem;color:var(--soft);font-size:.92rem}
-</style>
+<link rel="icon" href="assets/icon.webp">
+<meta name="theme-color" content="#2abaf4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f47a0" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pippin for macOS: your Mac's apps, for your AI agent">
+<meta property="og:description" content="Free, open-source Mac software that lets an AI agent use Mail, Calendar, Reminders, Notes, Contacts, Messages and Voice Memos. Made by Matthew Wagner.">
+<meta property="og:url" content="https://pippin.wagnerclinical.com/">
+<meta property="og:image" content="https://pippin.wagnerclinical.com/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-<header>
-<img src="data:image/webp;base64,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" width="96" height="96" alt="">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="hero">
+<div class="corner"></div>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="#main"><img src="assets/icon.webp" alt="" width="42" height="42">Pippin</a>
+<a href="#examples">Examples</a>
+<a href="setup.html">Setup</a>
+<a href="#data">Your data</a>
+<a href="#questions">Questions</a>
+</nav>
+<div class="wrap stage">
+<div>
 <h1>Pippin for macOS</h1>
 <p class="lead">Free, open-source Mac software that lets an AI agent use Mail, Calendar, Reminders, Notes, Contacts, Messages and Voice Memos on your Mac.</p>
+<div class="acts">
+<a class="btn go" href="https://github.com/mattwag05/pippin/releases/latest">Download the latest release</a>
+<a class="btn" href="setup.html">Set it up</a>
+<a class="plain" href="https://github.com/mattwag05/pippin">See the source code</a>
+</div>
+</div>
+<div class="show">
+<div class="bubble" aria-live="polite"><q id="ask">What's on my calendar tomorrow?</q><a id="see" href="#example-calendar">See the answer</a></div>
+<button class="bird" id="bird" type="button" disabled aria-label="Show another example"><svg viewBox="-14 -14 638 688" aria-hidden="true">
+<defs><path id="edge" d="M455.5 647 444.5 646.5 435 644.2 428.5 641.4 408 627.8 401.5 625.7 384 624.5 377.8 623 369.2 619.5 359.5 612 343.3 583.5 339.5 580.3 331.3 555.5 328 536.5 326.7 517.5 320.6 509 318.5 502.5 319 494 324.3 484 324.2 482 320.5 479.8 300 473.9 281 470 278 468.3 271.5 461.8 262.5 464 246.5 472.6 231.8 495.5 205.7 539.5 200.4 546 194.7 550.5 190 552.9 182.5 554.5 174.5 553.5 164 560.6 155 564 149 564 145.5 563.1 142 560.9 139 556.9 137.5 556.4 124 563.6 117.5 565.4 112.5 565.8 107.5 565.1 101 562.1 98 557.5 99.8 552 99 549.5 86.5 550.1 81 549.4 76 547.2 72.5 543.5 70.9 539 71.9 532 76 524.5 81.5 518.6 160 462.8 191 438.4 205.5 425.5 207.5 422.5 225.3 380 224.4 378.5 218.5 377.1 215 375.1 213.2 372 212.7 367 211.5 365.8 193 370.5 185.3 370.5 179 368.7 175 366 173.2 363 172.5 359.5 173.7 353.5 173 352.3 161 353.6 150.2 352.5 143 350.1 138 346.5 136.2 343.5 136 339 137.2 335.5 140.5 330.5 139.8 329 125.3 328 115.5 326 110 323.6 103.1 319 99.8 314 99.9 308.5 102.1 304.5 108.7 299.5 109.4 297.5 92.5 293.3 78 287 69 281 64.5 275.8 62.5 271.9 62 266.5 64 263.5 69.5 260.1 78.5 257.8 79.5 256.5 79.1 255.5 61.1 248 48 239.5 35.6 228.5 28.1 217 27 213.5 27.4 208.5 29.5 205.1 33 203.2 41.5 201.9 60 205.4 62 204.5 61 202.8 45.1 191 33.6 180.5 23.9 168 18.5 158 16 150.5 15 143.5 16.1 140 19.5 136.4 24.5 134.9 28.5 135.3 34.3 137.5 58 150.2 59.5 150.4 60 149.5 43 126.3 34.3 110 30.2 98 29 92 28.4 86 29 76.5 31.2 72 34.5 69.4 39.5 68.4 44.5 69.6 50 73.5 79 102.9 80.5 103.9 81.5 103.6 81.5 101.5 75 84 72 72 70.9 63.5 70.9 51 72.1 44 74.8 37.5 79 33.5 83 32.2 86 32.5 89 34 92.5 37.5 125.1 85 142.6 106.5 166.5 130.9 198.5 154.6 235.8 178.5 245.5 187 254.5 197.9 256.5 199 260.2 197.5 261 195.5 255.9 188 251.9 179.5 250 172 250.1 164 251.5 160.3 254.4 157.5 258.5 156.5 264 156.9 265.1 155.5 259.9 143.5 257.1 133 256.4 126.5 257 117.5 260 111.5 265 109 269 109.8 278 116.2 279.6 116 277 97.5 276.9 88.5 278.3 78.5 282.5 68 287.2 63.5 292.3 63.5 296.9 67 303 77 305 77.8 305.9 76 307.1 59 309.4 48.5 314.4 36.5 321 27.6 327 24.8 330.3 25.5 332.7 27.5 335.3 34.5 338.2 51.5 340 54 341.2 53 345.4 42 348.9 35.5 356.5 25 362 21 366 22.4 371 20.5 373 22.5 374.1 26.5 372.6 67 374.7 92 380.3 116.5 389 143.5 392.3 162 394.5 162.7 414 159 425.5 159 443 162 457 167.3 466.5 173.2 476.3 182 481.4 189 484.5 195.1 489.6 209 509 218.1 515.5 222.6 520 227.5 521.1 230.5 519.5 232.5 486.5 247.1 482.7 251.5 478.3 259.5 473.8 271 470.8 283.5 468.5 320.7 465.5 337.5 462.1 350.5 457.4 363.5 452 374.5 444 387.5 435.2 398.5 435.1 400 436.5 401.1 456.2 407 475 415.5 475.8 412.5 472.7 400.5 470.4 395 466 388.8 465.3 385 467 380.3 471 376 478.5 372.4 483.5 371.4 487.5 371.6 490 372.7 494 378.7 496.4 388 498.2 406 499.5 407.5 509 397.6 520.5 388.9 530.5 384.3 544.5 381.5 566 382.2 579.5 384.2 599.3 394.5 601.6 396 602.2 397.5 591 412.9 576 428.9 565.5 436.1 550 442.4 548.2 444.5 548.8 446.5 559 456 564 462.1 571.5 474.6 577.1 491 579.5 508 578.5 524 574.2 542.5 568.2 559 560.5 573.3 552.5 585.5 543 597 526 613.4 511.3 624.5 496.5 633.6 486.7 638.5 471.5 644.2ZM335.5 464.7 320.5 460.8 318.4 459 319.5 457.7 333 455.7 338.8 459 337.3 463Z"/><clipPath id="cut"><use href="#edge" clip-rule="evenodd"/></clipPath></defs>
+<use href="#edge" fill="#fff" stroke="#fff" stroke-width="20" stroke-linejoin="round"/>
+<image href="assets/bird.webp" width="610" height="660" clip-path="url(#cut)"/></svg></button>
+<p class="tip" id="tip" hidden>Press the bird for another example</p>
+</div>
+</div>
 </header>
-<p>
-<a class="button" href="https://github.com/mattwag05/pippin/releases/latest">Download the latest release</a>
-<a href="https://github.com/mattwag05/pippin">See the source code</a>
-</p>
-
+<main id="main">
+<section class="tour" id="examples">
+<div class="wrap">
+<h2>Ask your agent, and Pippin gets the answer</h2>
+<p class="sub">Pick an app to see what you could ask. The people and details are made up, and your agent will use its own words. Long ids are shortened.</p>
+<div class="tabs" id="tour-tabs" aria-label="Apps"></div>
+<article class="strip calendar" id="example-calendar" data-app="calendar">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="22" rx="4" class="f"/><path d="M4 13h24M11 3v6M21 3v6"/><path d="M10 19h4M18 19h4M10 23.5h4"/></svg>Calendar</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">What's on my calendar tomorrow?</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>calendar_events</b><br>from: "2026-12-30", to: "2026-12-31"</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">Three things: the dentist at 9:00, lunch with Owen at 12:30 and piano at 5:00. Nothing overlaps.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>events, what is left of today and conflicts</dd></div><div><dt>It can also</dt><dd>create, edit and delete events</dd></div></dl>
+</article>
+<article class="strip mail" id="example-mail" data-app="mail">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="19" rx="4" class="f"/><path d="M4.5 9.5 16 18l11.500-8.500"/></svg>Mail</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">Did the plumber send a quote?</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>mail_search</b><br>query: "quote", after: "2026-12-21"</code><code><b>mail_show</b><br>messageId: "Personal||INBOX||101"</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">Yes. Nora Vale sent it on Monday: $240 to replace the kitchen valve, good for two weeks.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>messages, attachments and signs of phishing</dd></div><div><dt>It can also</dt><dd>send, reply, forward, mark and move mail</dd></div></dl>
+</article>
+<article class="strip reminders" id="example-reminders" data-app="reminders">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="24" height="24" rx="6" class="f"/><path d="m9.500 16.500 4.500 4.500 8.500-10"/></svg>Reminders</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">Remind me to water the ferns every Monday.</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>reminders_create</b><br>title: "Water the ferns", due: "2027-01-04", repeat: "weekly on mon"</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">Done. It repeats every Monday, starting January 4.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>lists, due dates and finished items</dd></div><div><dt>It can also</dt><dd>create, edit, complete and delete reminders</dd></div></dl>
+</article>
+<article class="strip notes" id="example-notes" data-app="notes">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h13l6 6v17a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z" class="f"/><path d="M20 3v6h6M10 16h10M10 21.500h7"/></svg>Notes</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">Where's my packing list?</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>notes_search</b><br>query: "packing list"</code><code><b>notes_show</b><br>id: "x-coredata://…/p42"</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">In your Travel folder. It has a tent, a lantern, a rain jacket and two more things.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>notes and folders</dd></div><div><dt>It can also</dt><dd>create, edit and delete notes</dd></div></dl>
+</article>
+<article class="strip contacts" id="example-contacts" data-app="contacts">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="11" r="6.500" class="f"/><path d="M4 28c1-6.500 6-9 12-9s11 2.500 12 9z" class="f"/></svg>Contacts</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">What's Owen's work email?</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>contacts_search</b><br>query: "Owen Park"</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">It's owen@parkandsons.example.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>names, phone numbers, emails and groups</dd></div><div><dt>It can also</dt><dd>create, edit and delete contacts</dd></div></dl>
+</article>
+<article class="strip messages" id="example-messages" data-app="messages">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c7.500 0 13 4.500 13 10.500S23.500 25 16 25c-1.500 0-3-.2-4.300-.5L5 28l1.600-5.600C4.300 20.400 3 17.600 3 14.500 3 8.500 8.500 4 16 4z" class="f"/><path d="M10.500 14.500h.1M16 14.500h.1M21.500 14.500h.1" stroke-width="3.600"/></svg>Messages</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">Where did Mina say to meet?</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>messages_search</b><br>query: "meet", sinceHours: 48</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">At the north gate, at 6:15. Mina wrote that last night.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>chats and messages</dd></div><div><dt>It can also</dt><dd>write a draft, which you send yourself</dd></div></dl>
+</article>
+<article class="strip memos" id="example-memos" data-app="memos">
+<h3><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" class="f"/><path d="M8.500 14v4M12.300 11v10M16 8v16M19.700 11.500v9M23.500 14v4"/></svg>Voice Memos</h3>
+<ol class="cells">
+<li class="cell"><b class="cap">You ask</b><p class="say">What did I say in my last voice memo?</p></li>
+<li class="cell"><b class="cap">Pippin does</b><code><b>memos_list</b><br>limit: 1</code><code><b>memos_transcribe</b><br>id: "1F3B8A10-…"</code></li>
+<li class="cell"><b class="cap">Your agent answers</b><p class="say">You want to paint the shed blue, and to ask Nora for the leftover primer.</p></li>
+</ol>
+<dl class="can"><div><dt>It can look up</dt><dd>recordings, transcripts and summaries</dd></div><div><dt>It can also</dt><dd>export and delete recordings, or turn one into reminders</dd></div></dl>
+</article>
+<p class="note">An agent you connect can make changes as well as look things up, so give it only the apps you want it to change.</p>
+</div>
+</section>
+<section>
+<div class="wrap two">
+<div>
 <h2>How it works</h2>
 <p>Pippin is one program that runs on your Mac. Claude Code, Codex, Hermes and other apps that support MCP, the Model Context Protocol, can start it and ask it to look something up or make a change. You choose which of your apps an agent can use.</p>
-
+</div>
+<div id="install">
 <h2>Install</h2>
 <p>You need a Mac with Apple silicon and macOS 15 or later.</p>
-<pre><code>brew install mattwag05/tap/pippin</code></pre>
+<div class="cmd" data-name="the install command"><pre tabindex="0"><code>brew install mattwag05/tap/pippin</code></pre></div>
 <p>Pippin can read an app only after you give it permission in macOS.</p>
-
+<p><a href="setup.html">See every step, with the command for your agent</a></p>
+</div>
+</div>
+</section>
+<section class="data" id="data">
+<div class="wrap">
 <h2>Your data</h2>
-<p>Pippin has no account, no server of its own and no telemetry, and its maker receives none of your data. What your agent reads through Pippin does go to the AI model your agent uses.</p>
-
+<p class="sub">Pippin has no account, no server of its own and no telemetry, and its maker receives none of your data. What your agent reads through Pippin does go to the AI model your agent uses.</p>
+<p class="sub">Pippin's optional AI features, such as summaries and voice memo transcripts, use models on your Mac by default. If you set up an outside service for them, that service receives the text or recordings they work on.</p>
+<div class="flow">
+<div class="mac"><b>On your Mac</b>
+<div class="node"><span class="mail"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="26" height="19" rx="4" class="f"/><path d="M4.5 9.5 16 18l11.500-8.500"/></svg></span>Your apps</div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 40 28"><path d="M3 14h32M24 4l11 10-11 10"/></svg></div>
+<div class="node"><img src="assets/icon.webp" alt="" width="48" height="48">Pippin</div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 40 28"><path d="M3 14h32M24 4l11 10-11 10"/></svg></div>
+<div class="node">Your agent</div>
+</div><div class="arrow" aria-hidden="true"><svg viewBox="0 0 40 28"><path d="M3 14h32M24 4l11 10-11 10"/></svg></div>
+<div class="away"><b>Wherever it runs</b><div class="node">The AI model your agent uses</div></div>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two">
+<div>
 <h2>Who makes it</h2>
 <p>Pippin is made and maintained by Matthew Wagner, an individual developer who also owns this domain.</p>
 <p>Despite the address, Pippin is Mac software and not a medical service. Nothing here is medical advice.</p>
-
+</div>
+<div id="questions">
 <h2>Questions</h2>
-<p>Open an <a href="https://github.com/mattwag05/pippin/issues">issue on GitHub</a>, without private details. For a security problem, use the <a href="https://github.com/mattwag05/pippin/security">private report on GitHub</a>.</p>
-
-<footer>
-<p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
-</footer>
+<p>Open an <a href="https://github.com/mattwag05/pippin/issues">issue on GitHub</a>, without private details. For a security problem, use the <a href="https://github.com/mattwag05/pippin/security/advisories/new">private report on GitHub</a>.</p>
+</div>
+</div>
+</section>
 </main>
+<footer>
+<div class="wrap">
+<p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
+<p><a href="https://github.com/mattwag05/pippin/tree/v2.3.1/docs">Documentation for 2.3.1</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
+</div>
+</footer>
+<p id="said" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+<script src="assets/site.js"></script>
 </body>
 </html>
