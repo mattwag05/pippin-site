@@ -49,7 +49,7 @@
 <p>Run this in Terminal. It uses <a href="https://brew.sh">Homebrew</a>.</p>
 <div class="cmd" data-name="the install command"><pre tabindex="0"><code>brew install mattwag05/tap/pippin</code></pre></div>
 <p>To get transcripts of voice memos, also run the command that Homebrew prints at the end.</p>
-<p>Without Homebrew, download the <code>.tar.gz</code> file from the <a href="https://github.com/mattwag05/pippin/releases/latest">latest release</a> and follow <a href="https://github.com/mattwag05/pippin/blob/v3.0.0/README.md#install">the manual steps</a>. Settings that name <code>/opt/homebrew/bin/pippin</code> then need the place where you put it.</p></div></li>
+<p>Without Homebrew, download the <code>.tar.gz</code> file from the <a href="https://github.com/mattwag05/pippin/releases/latest">latest release</a> and follow <a href="https://github.com/mattwag05/pippin/blob/v3.1.0/README.md#install">the manual steps</a>. Settings that name <code>/opt/homebrew/bin/pippin</code> then need the place where you put it.</p></div></li>
 <li><div><h2>Give it permission</h2>
 <p>macOS asks you about each app. Say yes only to the ones you want Pippin to use.</p>
 <div class="cmd" data-name="the permissions command"><pre tabindex="0"><code>pippin permissions</code></pre></div>
@@ -65,7 +65,7 @@
 <label class="messages"><input type="checkbox" id="app-messages" value="messages"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c7.500 0 13 4.500 13 10.500S23.500 25 16 25c-1.500 0-3-.2-4.300-.5L5 28l1.600-5.600C4.300 20.400 3 17.600 3 14.500 3 8.500 8.500 4 16 4z" class="f"/><path d="M10.500 14.500h.1M16 14.500h.1M21.500 14.500h.1" stroke-width="3.600"/></svg>Messages</label>
 <label class="memos"><input type="checkbox" id="app-memos" value="memos"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" class="f"/><path d="M8.500 14v4M12.300 11v10M16 8v16M19.700 11.500v9M23.500 14v4"/></svg>Voice Memos</label>
 </div></fieldset>
-<p>The list of apps limits which ones the agent can reach, not what it may do in them. With an app, it can look things up and also make changes. Sending mail, deleting and changing contacts wait for <a href="index.html#approval">your click on the Mac</a>. Many smaller changes don't ask. <a href="https://github.com/mattwag05/pippin/blob/v3.0.0/docs/safety-model.md">What Pippin checks, and how to block single tools</a></p>
+<p>The list of apps limits which ones the agent can reach, not what it may do in them. With an app, it can look things up and also make changes. In 3.1, protected actions require <a href="index.html#approval">approval in a compatible client</a> or exact Terminal preauthorization by the owner. Without either, Pippin refuses the action. Hermes Agent 1.1.2 approval behavior was verified; native approvals in Claude Desktop Chat and ChatGPT were not qualified. Version 3.0 uses a dialog on the Mac. Many smaller changes don't ask. <a href="https://github.com/mattwag05/pippin/blob/v3.1.0/docs/safety-model.md">What Pippin checks, and how to block single tools</a></p>
 <p class="err" id="none" role="alert" hidden>Pick at least one app.</p>
 <p class="which" id="which" hidden>Which agent are you connecting?</p>
 <div class="tabs" id="agent-tabs" aria-labelledby="which"></div>
@@ -88,7 +88,7 @@
     }
   }
 }</code></pre></div></div>
-<p>These steps are for an agent that runs on this Mac. The Terminal commands need the agent's own command-line tool, and these steps don't work in Claude or ChatGPT on the web. For other agents, see <a href="https://github.com/mattwag05/pippin/blob/v3.0.0/docs/plugin.md">the plugin guide</a> and <a href="https://github.com/mattwag05/pippin/blob/v3.0.0/docs/mcp-server.md">the MCP guide</a>.</p></div></li>
+<p>These steps are for an agent that runs on this Mac. The Terminal commands need the agent's own command-line tool, and these steps don't work in Claude or ChatGPT on the web. For other agents, see <a href="https://github.com/mattwag05/pippin/blob/v3.1.0/docs/plugin.md">the plugin guide</a> and <a href="https://github.com/mattwag05/pippin/blob/v3.1.0/docs/mcp-server.md">the MCP guide</a>.</p></div></li>
 <li><div><h2>Ask something</h2>
 <p>Try “What's on my calendar tomorrow?”, or take an idea from <a href="index.html#examples">the examples</a>.</p></div></li>
 </ol>
@@ -110,7 +110,7 @@
 <footer>
 <div class="wrap">
 <p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
-<p><a href="https://github.com/mattwag05/pippin/tree/v3.0.0/docs">Documentation for 3.0.0</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
+<p><a href="https://github.com/mattwag05/pippin/tree/v3.1.0/docs">Documentation for 3.1.0</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
 </div>
 </footer>
 <p id="said" role="status" class="visually-hidden"></p>
