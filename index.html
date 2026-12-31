@@ -126,17 +126,17 @@
 <div class="wrap two">
 <div>
 <h2>Your agent wants to send. You decide.</h2>
-<p>Sending mail, deleting anything and changing a contact opens a dialog on your Mac. Allow Once covers that one action, once. If you do nothing, it is refused, and no setting turns this off.</p>
-<p>Many smaller changes, like a new reminder, don't ask. An agent that can run commands on your Mac by itself can skip the dialog. <a href="https://github.com/mattwag05/pippin/blob/v3.0.0/docs/safety-model.md">What Pippin checks, and what it can't</a></p>
+<p>In Pippin 3.1, protected actions such as sending mail or deleting records require approval in a compatible client. Hermes Agent 1.1.2 approval behavior has been verified. Native approvals in Claude Desktop Chat and ChatGPT have not been qualified. Without a compatible form or an exact approval you set in Terminal, Pippin refuses the action.</p>
+<p>Many smaller changes, like a new reminder, don't ask. Version 3.0 uses the on-Mac approval dialog shown here. An agent with unrestricted Terminal access can bypass MCP approval controls. <a href="https://github.com/mattwag05/pippin/blob/v3.1.0/docs/safety-model.md">What Pippin checks, and what it can't</a></p>
 </div>
 <div>
-<div class="dlg" role="group" aria-label="A drawn copy of the approval dialog"><b>Pippin: allow this?</b>
+<div class="dlg" role="group" aria-label="A drawn copy of the Pippin 3.0 approval dialog"><b>Pippin 3.0: allow this?</b>
 <p>An app on this Mac wants to send an email.</p>
 <p>To: nora@fernhill-garden.example<br>Subject: East bed</p>
 <p>Text (41 characters):<br>| Thursday works. I'll bring the seedlings.</p>
 <p>Allow it only if you asked for exactly this. It is refused if you do nothing.</p>
 <div class="btns"><button type="button" id="deny" disabled>Deny</button><button type="button" id="allow" disabled>Allow Once</button></div></div>
-<p class="did" id="did" aria-live="polite">A drawn copy with the dialog's own words. Nothing is sent from this page.</p>
+<p class="did" id="did" aria-live="polite">Version 3.0 example. Nothing is sent from this page.</p>
 </div>
 </div>
 </section>
@@ -187,7 +187,7 @@
 <footer>
 <div class="wrap">
 <p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
-<p><a href="https://github.com/mattwag05/pippin/tree/v3.0.0/docs">Documentation for 3.0.0</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
+<p><a href="https://github.com/mattwag05/pippin/tree/v3.1.0/docs">Documentation for 3.1.0</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
 </div>
 </footer>
 <p id="said" role="status" class="visually-hidden"></p>
