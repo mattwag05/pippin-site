@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install and permissions · Pippin docs</title>
+<meta name="description" content="Install Pippin with or without Homebrew, give it permission in macOS, and keep it working after an update.">
+<link rel="canonical" href="https://pippin.wagnerclinical.com/docs/install.html">
+<link rel="icon" href="../assets/icon.webp">
+<meta name="theme-color" content="#2abaf4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f47a0" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Install and permissions · Pippin docs">
+<meta property="og:description" content="Install Pippin with or without Homebrew, give it permission in macOS, and keep it working after an update.">
+<meta property="og:url" content="https://pippin.wagnerclinical.com/docs/install.html">
+<meta property="og:image" content="https://pippin.wagnerclinical.com/assets/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="hero top slim">
+<div class="corner"></div>
+<nav class="wrap" aria-label="Main">
+<a class="brand" href="../index.html"><img src="../assets/icon.webp" alt="" width="42" height="42">Pippin</a>
+<a href="../index.html#examples">Examples</a>
+<a href="../setup.html">Setup</a>
+<a href="../docs/index.html" aria-current=page>Docs</a>
+<a href="../changelog.html">Changelog</a>
+<a href="../index.html#data">Your data</a>
+<a href="../index.html#questions">Questions</a>
+</nav>
+<div class="wrap stage"><div><h1>Install and permissions</h1><p class="lead">Get Pippin onto your Mac, let it use the apps you choose, and keep it working after an update.</p></div>
+<div class="show"><div class="bird"><svg viewBox="-14 -14 638 688" aria-hidden="true">
+<defs><path id="edge" d="M455.5 647 444.5 646.5 435 644.2 428.5 641.4 408 627.8 401.5 625.7 384 624.5 377.8 623 369.2 619.5 359.5 612 343.3 583.5 339.5 580.3 331.3 555.5 328 536.5 326.7 517.5 320.6 509 318.5 502.5 319 494 324.3 484 324.2 482 320.5 479.8 300 473.9 281 470 278 468.3 271.5 461.8 262.5 464 246.5 472.6 231.8 495.5 205.7 539.5 200.4 546 194.7 550.5 190 552.9 182.5 554.5 174.5 553.5 164 560.6 155 564 149 564 145.5 563.1 142 560.9 139 556.9 137.5 556.4 124 563.6 117.5 565.4 112.5 565.8 107.5 565.1 101 562.1 98 557.5 99.8 552 99 549.5 86.5 550.1 81 549.4 76 547.2 72.5 543.5 70.9 539 71.9 532 76 524.5 81.5 518.6 160 462.8 191 438.4 205.5 425.5 207.5 422.5 225.3 380 224.4 378.5 218.5 377.1 215 375.1 213.2 372 212.7 367 211.5 365.8 193 370.5 185.3 370.5 179 368.7 175 366 173.2 363 172.5 359.5 173.7 353.5 173 352.3 161 353.6 150.2 352.5 143 350.1 138 346.5 136.2 343.5 136 339 137.2 335.5 140.5 330.5 139.8 329 125.3 328 115.5 326 110 323.6 103.1 319 99.8 314 99.9 308.5 102.1 304.5 108.7 299.5 109.4 297.5 92.5 293.3 78 287 69 281 64.5 275.8 62.5 271.9 62 266.5 64 263.5 69.5 260.1 78.5 257.8 79.5 256.5 79.1 255.5 61.1 248 48 239.5 35.6 228.5 28.1 217 27 213.5 27.4 208.5 29.5 205.1 33 203.2 41.5 201.9 60 205.4 62 204.5 61 202.8 45.1 191 33.6 180.5 23.9 168 18.5 158 16 150.5 15 143.5 16.1 140 19.5 136.4 24.5 134.9 28.5 135.3 34.3 137.5 58 150.2 59.5 150.4 60 149.5 43 126.3 34.3 110 30.2 98 29 92 28.4 86 29 76.5 31.2 72 34.5 69.4 39.5 68.4 44.5 69.6 50 73.5 79 102.9 80.5 103.9 81.5 103.6 81.5 101.5 75 84 72 72 70.9 63.5 70.9 51 72.1 44 74.8 37.5 79 33.5 83 32.2 86 32.5 89 34 92.5 37.5 125.1 85 142.6 106.5 166.5 130.9 198.5 154.6 235.8 178.5 245.5 187 254.5 197.9 256.5 199 260.2 197.5 261 195.5 255.9 188 251.9 179.5 250 172 250.1 164 251.5 160.3 254.4 157.5 258.5 156.5 264 156.9 265.1 155.5 259.9 143.5 257.1 133 256.4 126.5 257 117.5 260 111.5 265 109 269 109.8 278 116.2 279.6 116 277 97.5 276.9 88.5 278.3 78.5 282.5 68 287.2 63.5 292.3 63.5 296.9 67 303 77 305 77.8 305.9 76 307.1 59 309.4 48.5 314.4 36.5 321 27.6 327 24.8 330.3 25.5 332.7 27.5 335.3 34.5 338.2 51.5 340 54 341.2 53 345.4 42 348.9 35.5 356.5 25 362 21 366 22.4 371 20.5 373 22.5 374.1 26.5 372.6 67 374.7 92 380.3 116.5 389 143.5 392.3 162 394.5 162.7 414 159 425.5 159 443 162 457 167.3 466.5 173.2 476.3 182 481.4 189 484.5 195.1 489.6 209 509 218.1 515.5 222.6 520 227.5 521.1 230.5 519.5 232.5 486.5 247.1 482.7 251.5 478.3 259.5 473.8 271 470.8 283.5 468.5 320.7 465.5 337.5 462.1 350.5 457.4 363.5 452 374.5 444 387.5 435.2 398.5 435.1 400 436.5 401.1 456.2 407 475 415.5 475.8 412.5 472.7 400.5 470.4 395 466 388.8 465.3 385 467 380.3 471 376 478.5 372.4 483.5 371.4 487.5 371.6 490 372.7 494 378.7 496.4 388 498.2 406 499.5 407.5 509 397.6 520.5 388.9 530.5 384.3 544.5 381.5 566 382.2 579.5 384.2 599.3 394.5 601.6 396 602.2 397.5 591 412.9 576 428.9 565.5 436.1 550 442.4 548.2 444.5 548.8 446.5 559 456 564 462.1 571.5 474.6 577.1 491 579.5 508 578.5 524 574.2 542.5 568.2 559 560.5 573.3 552.5 585.5 543 597 526 613.4 511.3 624.5 496.5 633.6 486.7 638.5 471.5 644.2ZM335.5 464.7 320.5 460.8 318.4 459 319.5 457.7 333 455.7 338.8 459 337.3 463Z"/><clipPath id="cut"><use href="#edge" clip-rule="evenodd"/></clipPath></defs>
+<use href="#edge" fill="#fff" stroke="#fff" stroke-width="20" stroke-linejoin="round"/>
+<image href="../assets/bird.webp" width="610" height="660" clip-path="url(#cut)"/></svg></div></div></div></header>
+<main id="main"><div class="wrap docs">
+<details class="menu"><summary>All docs pages</summary><nav aria-label="Docs"><ul><li><a href="index.html"><span class="ico"><svg class="glyph i-book" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8C13 5 8 4.500 4 5v20c4-.5 9 0 12 3 3-3 8-3.500 12-3V5c-4-.5-9 0-12 3z" class="f"/><path d="M16 8v20"/></svg></span>Overview</a></li><li><a href="install.html" aria-current=page><span class="ico"><svg class="glyph i-install" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 19v6a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3v-6h-7l-2 3h-6l-2-3z" class="f"/><path d="M16 3v13M10.500 11 16 16.500 21.500 11"/></svg></span>Install</a><ul><li><a href="#with-homebrew">With Homebrew</a></li><li><a href="#without-homebrew">Without Homebrew</a></li><li><a href="#give-it-permission">Give it permission</a></li><li><a href="#turn-on-full-disk-access">Turn on Full Disk Access</a></li><li><a href="#let-an-agent-see-a-messages-chat">Let an agent see a Messages chat</a></li><li><a href="#update-it">Update it</a></li><li><a href="#remove-it">Remove it</a></li></ul></li><li><a href="connect.html"><span class="ico"><svg class="glyph i-connect" viewBox="0 0 32 32" aria-hidden="true"><path d="M11.500 3v7M20.500 3v7M16 24v5"/><path d="M6.500 10h19v5a9.500 9.500 0 0 1-19 0z" class="f"/></svg></span>Connect your agent</a></li><li><a href="tools.html"><span class="ico"><svg class="glyph i-tools" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="10" height="10" rx="2.500" class="f"/><rect x="18" y="4" width="10" height="10" rx="2.500" class="f"/><rect x="4" y="18" width="10" height="10" rx="2.500" class="f"/><rect x="18" y="18" width="10" height="10" rx="5" class="f"/></svg></span>Tools</a></li><li><a href="approvals.html"><span class="ico"><svg class="glyph i-approvals" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 7v8c0 7-4.500 11.500-11 14C9.500 26.500 5 22 5 15V7z" class="f"/><path d="m11 15.500 3.500 3.500 6.500-7"/></svg></span>Approvals and safety</a></li><li><a href="remote.html"><span class="ico"><svg class="glyph i-remote" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="17" height="13" rx="2.500" class="f"/><path d="M11.500 18v6M7 24h9"/><rect x="19" y="13" width="10" height="15" rx="2.500" class="f"/></svg></span>Remote access</a></li><li><a href="cli.html"><span class="ico"><svg class="glyph i-cli" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="4" class="f"/><path d="m9 12 5 4-5 4M17 21h6"/></svg></span>Command line</a></li><li><a href="fix.html"><span class="ico"><svg class="glyph i-fix" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" class="f"/><path d="M12 12.500c0-5 8-5 8 0 0 3-4 3-4 6.500M16 23.500h.1"/></svg></span>Troubleshooting</a></li></ul></nav></details>
+<div class="side"><nav aria-label="Docs"><ul><li><a href="index.html"><span class="ico"><svg class="glyph i-book" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8C13 5 8 4.500 4 5v20c4-.5 9 0 12 3 3-3 8-3.500 12-3V5c-4-.5-9 0-12 3z" class="f"/><path d="M16 8v20"/></svg></span>Overview</a></li><li><a href="install.html" aria-current=page><span class="ico"><svg class="glyph i-install" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 19v6a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3v-6h-7l-2 3h-6l-2-3z" class="f"/><path d="M16 3v13M10.500 11 16 16.500 21.500 11"/></svg></span>Install</a><ul><li><a href="#with-homebrew">With Homebrew</a></li><li><a href="#without-homebrew">Without Homebrew</a></li><li><a href="#give-it-permission">Give it permission</a></li><li><a href="#turn-on-full-disk-access">Turn on Full Disk Access</a></li><li><a href="#let-an-agent-see-a-messages-chat">Let an agent see a Messages chat</a></li><li><a href="#update-it">Update it</a></li><li><a href="#remove-it">Remove it</a></li></ul></li><li><a href="connect.html"><span class="ico"><svg class="glyph i-connect" viewBox="0 0 32 32" aria-hidden="true"><path d="M11.500 3v7M20.500 3v7M16 24v5"/><path d="M6.500 10h19v5a9.500 9.500 0 0 1-19 0z" class="f"/></svg></span>Connect your agent</a></li><li><a href="tools.html"><span class="ico"><svg class="glyph i-tools" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="10" height="10" rx="2.500" class="f"/><rect x="18" y="4" width="10" height="10" rx="2.500" class="f"/><rect x="4" y="18" width="10" height="10" rx="2.500" class="f"/><rect x="18" y="18" width="10" height="10" rx="5" class="f"/></svg></span>Tools</a></li><li><a href="approvals.html"><span class="ico"><svg class="glyph i-approvals" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3 27 7v8c0 7-4.500 11.500-11 14C9.500 26.500 5 22 5 15V7z" class="f"/><path d="m11 15.500 3.500 3.500 6.500-7"/></svg></span>Approvals and safety</a></li><li><a href="remote.html"><span class="ico"><svg class="glyph i-remote" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="17" height="13" rx="2.500" class="f"/><path d="M11.500 18v6M7 24h9"/><rect x="19" y="13" width="10" height="15" rx="2.500" class="f"/></svg></span>Remote access</a></li><li><a href="cli.html"><span class="ico"><svg class="glyph i-cli" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="4" class="f"/><path d="m9 12 5 4-5 4M17 21h6"/></svg></span>Command line</a></li><li><a href="fix.html"><span class="ico"><svg class="glyph i-fix" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13" class="f"/><path d="M12 12.500c0-5 8-5 8 0 0 3-4 3-4 6.500M16 23.500h.1"/></svg></span>Troubleshooting</a></li></ul></nav></div>
+<article class="prose install">
+<p>You need a Mac with Apple silicon and macOS 15 or later.</p>
+<h2 id="with-homebrew">With Homebrew</h2>
+<p>Run this in Terminal.</p>
+<div class="cmd" data-name="the install command"><pre tabindex="0"><code>brew install mattwag05/tap/pippin</code></pre></div>
+<p>To get transcripts of voice memos, also run the command that Homebrew prints at the end.</p>
+<h2 id="without-homebrew">Without Homebrew</h2>
+<p>Download the program from the latest release and put it in a folder of your own.</p>
+<div class="cmd" data-name="the download commands"><pre tabindex="0"><code>curl -LO https://github.com/mattwag05/pippin/releases/download/v3.1.0/pippin-3.1.0-arm64-macos.tar.gz
+tar xzf pippin-3.1.0-arm64-macos.tar.gz
+mkdir -p ~/.local/bin &amp;&amp; mv pippin-3.1.0-arm64-macos ~/.local/bin/pippin</code></pre></div>
+<p>If Terminal then says <code>command not found</code>, use the full path, <code>~/.local/bin/pippin</code>. Your agent's settings need the full path too.</p>
+<h2 id="give-it-permission">Give it permission</h2>
+<p>macOS asks you about each app. Run this once in Terminal and say yes only to the apps you want Pippin to use.</p>
+<div class="cmd" data-name="the permissions command"><pre tabindex="0"><code>pippin permissions</code></pre></div>
+<p>Do this yourself before you connect an agent. When an agent runs Pippin in the background, macOS can refuse without showing you a question.</p>
+<table><thead><tr><th scope="col">For</th><th scope="col">macOS asks for</th><th scope="col">How you allow it</th></tr></thead><tbody><tr><td data-h="For">Reminders, Calendar, Contacts</td><td data-h="macOS asks for">Access to that app</td><td data-h="How you allow it"><code>pippin permissions</code></td></tr><tr><td data-h="For">Mail, Notes</td><td data-h="macOS asks for">Automation</td><td data-h="How you allow it"><code>pippin permissions</code></td></tr><tr><td data-h="For">Messages, Voice Memos</td><td data-h="macOS asks for">Full Disk Access</td><td data-h="How you allow it">By hand, as below</td></tr><tr><td data-h="For">Faster mail lists and search (optional)</td><td data-h="macOS asks for">Full Disk Access</td><td data-h="How you allow it">By hand, as below</td></tr></tbody></table>
+<p>To see what is ready and what is missing, run <code>pippin doctor</code>.</p>
+<h2 id="turn-on-full-disk-access">Turn on Full Disk Access</h2>
+<p>You give this to the <code>pippin</code> program itself, not to Terminal or your agent's app. <code>pippin doctor</code> prints the path to use.</p>
+<div class="how"><ol><li>Open <b>System Settings</b>, then <b>Privacy &amp; Security</b>, then <b>Full Disk Access</b>, and click <b>+</b>.</li><li>Press Cmd-Shift-G, enter the path from <code>pippin doctor</code>, and click <b>Open</b>.</li><li>Click <b>Bypass System Protections</b> and confirm each item. Voice Memos needs this. For Messages or Mail alone, choosing the folder <code>~/Library/Messages</code> or <code>~/Library/Mail</code> may be enough.</li><li>Click <b>Turn On Full Disk Access</b>, enter your password, and click <b>Modify Settings</b>.</li></ol></div>
+<p>Those are the steps in macOS 27.3 and later. In earlier versions, add the path with <b>+</b> and turn its switch on.</p>
+<h2 id="let-an-agent-see-a-messages-chat">Let an agent see a Messages chat</h2>
+<p>Agents see no chat until you name it. Find its id, then allow that one.</p>
+<div class="cmd" data-name="the command that lists chats"><pre tabindex="0"><code>pippin messages list</code></pre></div>
+<div class="cmd" data-name="the command that shows a chat to agents"><pre tabindex="0"><code>pippin messages visible add "iMessage;-;+15551234567"</code></pre></div>
+<p><code>pippin messages visible remove</code> takes it back.</p>
+<h2 id="update-it">Update it</h2>
+<div class="cmd" data-name="the update command"><pre tabindex="0"><code>brew upgrade mattwag05/tap/pippin</code></pre></div>
+<p>Homebrew puts each version in a new place, and macOS then treats it as a new program. After an update, run <code>pippin permissions</code> again, add Full Disk Access again if you use it, and start a new session in your agent.</p>
+<p>Keep one copy of Pippin on your Mac, because each copy has its own permissions. <code>pippin doctor</code> tells you if it finds more.</p>
+<h2 id="remove-it">Remove it</h2>
+<div class="cmd" data-name="the remove command"><pre tabindex="0"><code>brew uninstall mattwag05/tap/pippin</code></pre></div>
+<p>Take Pippin out of your agent's settings too. Your settings, the log of changes and saved copies stay in your user folder until you delete them. <a href="https://github.com/mattwag05/pippin/blob/v3.1.0/SECURITY.md#files-pippin-writes">The security page</a> lists each file.</p>
+<nav class="near" aria-label="Nearby pages"><a class="prev" href="index.html"><small>Before this</small>Overview</a><a class="next" href="connect.html"><small>Next</small>Connect your agent</a></nav>
+</article></div></main>
+<footer>
+<div class="wrap">
+<p>Pippin is licensed under Apache 2.0. It is an independent project and is not affiliated with Apple.</p>
+<p><a href="../docs/index.html">Docs for 3.1.0</a> · <a href="../changelog.html">Changelog</a> · <a href="https://github.com/mattwag05/pippin">Source code</a></p>
+</div>
+</footer>
+<p id="said" role="status" class="visually-hidden"></p>
+<script src="../assets/site.js"></script>
+<script src="../assets/docs.js"></script>
+</body>
+</html>
